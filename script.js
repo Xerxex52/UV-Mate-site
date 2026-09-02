@@ -26,6 +26,7 @@ document.querySelectorAll('[data-year]').forEach((node) => {
 const english = {
   'Aller au contenu': 'Skip to content',
   'Ouvrir le menu': 'Open menu',
+  'Pilotage S3/P4': 'S3/P4 control',
   'Fonctionnalités': 'Features',
   'Gratuit vs Pro': 'Free vs Pro',
   'Questions': 'FAQ',
@@ -53,6 +54,20 @@ const english = {
   '12 consommables suivis': '12 items tracked',
   'Une seule app pour tout l’atelier': 'One app for your entire workshop',
   'iCloud avec Pro': 'iCloud with Pro',
+  'Pilotage distant S3 & P4': 'Remote control with S3 & P4',
+  'L’iPhone prépare.': 'The iPhone prepares.',
+  'L’atelier continue.': 'The workshop keeps moving.',
+  'Envoyez vos tâches depuis UV Mate vers un contrôleur S3 ou P4. La production peut avancer hors ligne, puis les tâches terminées reviennent automatiquement dans l’iPhone dès la reconnexion.': 'Send jobs from UV Mate to an S3 or P4 controller. Production can keep moving offline, and completed jobs return automatically to the iPhone when it reconnects.',
+  'Préparez sur l’iPhone': 'Prepare on iPhone',
+  'Produisez hors ligne': 'Produce offline',
+  'Récupérez les résultats': 'Retrieve the results',
+  'Application principale': 'Main app',
+  'UV Mate': 'UV Mate',
+  'sur iPhone': 'on iPhone',
+  'Écrans d’atelier': 'Workshop displays',
+  'Fonctionnement hors ligne': 'Offline operation',
+  'Au retour': 'On return',
+  'Tâches et compteurs synchronisés': 'Jobs and counters synchronized',
   'Tout ce qui compte, au même endroit': 'Everything that matters, in one place',
   'Un parcours cohérent': 'One connected workflow',
   'Pilotez. Produisez. Mesurez.': 'Plan. Produce. Measure.',
@@ -186,6 +201,7 @@ const english = {
 const german = {
   'Aller au contenu': 'Zum Inhalt springen',
   'Ouvrir le menu': 'Menü öffnen',
+  'Pilotage S3/P4': 'S3/P4-Steuerung',
   'Fonctionnalités': 'Funktionen',
   'Gratuit vs Pro': 'Kostenlos vs. Pro',
   'Questions': 'FAQ',
@@ -213,6 +229,20 @@ const german = {
   '12 consommables suivis': '12 Artikel überwacht',
   'Une seule app pour tout l’atelier': 'Eine App für die gesamte Werkstatt',
   'iCloud avec Pro': 'iCloud mit Pro',
+  'Pilotage distant S3 & P4': 'Fernsteuerung mit S3 & P4',
+  'L’iPhone prépare.': 'Das iPhone bereitet vor.',
+  'L’atelier continue.': 'Die Werkstatt arbeitet weiter.',
+  'Envoyez vos tâches depuis UV Mate vers un contrôleur S3 ou P4. La production peut avancer hors ligne, puis les tâches terminées reviennent automatiquement dans l’iPhone dès la reconnexion.': 'Senden Sie Aufträge aus UV Mate an einen S3- oder P4-Controller. Die Produktion läuft offline weiter und erledigte Aufträge werden beim erneuten Verbinden automatisch auf das iPhone übertragen.',
+  'Préparez sur l’iPhone': 'Auf dem iPhone vorbereiten',
+  'Produisez hors ligne': 'Offline produzieren',
+  'Récupérez les résultats': 'Ergebnisse übernehmen',
+  'Application principale': 'Haupt-App',
+  'UV Mate': 'UV Mate',
+  'sur iPhone': 'auf dem iPhone',
+  'Écrans d’atelier': 'Werkstatt-Displays',
+  'Fonctionnement hors ligne': 'Offline-Betrieb',
+  'Au retour': 'Bei der Rückkehr',
+  'Tâches et compteurs synchronisés': 'Aufträge und Zähler synchronisiert',
   'Tout ce qui compte, au même endroit': 'Alles Wichtige an einem Ort',
   'Un parcours cohérent': 'Ein durchgängiger Ablauf',
   'Pilotez. Produisez. Mesurez.': 'Planen. Produzieren. Messen.',
@@ -343,6 +373,7 @@ const german = {
 const spanish = {
   'Aller au contenu': 'Ir al contenido',
   'Ouvrir le menu': 'Abrir el menú',
+  'Pilotage S3/P4': 'Control S3/P4',
   'Fonctionnalités': 'Funciones',
   'Gratuit vs Pro': 'Gratis vs. Pro',
   'Questions': 'Preguntas',
@@ -370,6 +401,20 @@ const spanish = {
   '12 consommables suivis': '12 artículos controlados',
   'Une seule app pour tout l’atelier': 'Una sola app para todo el taller',
   'iCloud avec Pro': 'iCloud con Pro',
+  'Pilotage distant S3 & P4': 'Control remoto con S3 y P4',
+  'L’iPhone prépare.': 'El iPhone prepara.',
+  'L’atelier continue.': 'El taller continúa.',
+  'Envoyez vos tâches depuis UV Mate vers un contrôleur S3 ou P4. La production peut avancer hors ligne, puis les tâches terminées reviennent automatiquement dans l’iPhone dès la reconnexion.': 'Envía los trabajos desde UV Mate a un controlador S3 o P4. La producción puede continuar sin conexión y los trabajos terminados vuelven automáticamente al iPhone cuando se reconecta.',
+  'Préparez sur l’iPhone': 'Prepara en el iPhone',
+  'Produisez hors ligne': 'Produce sin conexión',
+  'Récupérez les résultats': 'Recupera los resultados',
+  'Application principale': 'Aplicación principal',
+  'UV Mate': 'UV Mate',
+  'sur iPhone': 'en iPhone',
+  'Écrans d’atelier': 'Pantallas del taller',
+  'Fonctionnement hors ligne': 'Funcionamiento sin conexión',
+  'Au retour': 'Al volver',
+  'Tâches et compteurs synchronisés': 'Trabajos y contadores sincronizados',
   'Tout ce qui compte, au même endroit': 'Todo lo importante, en un solo lugar',
   'Un parcours cohérent': 'Un flujo coherente',
   'Pilotez. Produisez. Mesurez.': 'Planifica. Produce. Mide.',
@@ -523,6 +568,190 @@ document.querySelectorAll('[alt], [aria-label]').forEach((element) => {
   localizedAttributes.set(element, values);
 });
 
+Object.assign(english, {
+  'Comment ça marche': 'How it works',
+  'L’application': 'The app',
+  'Les offres': 'Plans',
+  'L’atelier avance.': 'The workshop keeps moving.',
+  'Même sans votre iPhone.': 'Even without your iPhone.',
+  'Préparez vos tâches sur l’iPhone. Exécutez-les près de la machine sur un écran S3 ou P4. UV Mate réunit le suivi, le stock et les résultats sans double saisie.': 'Prepare jobs on your iPhone. Run them beside the machine on an S3 or P4 display. UV Mate keeps tracking, inventory and results together without duplicate entry.',
+  'Voir le fonctionnement': 'See how it works',
+  'Découvrir l’application': 'Discover the app',
+  'Travail hors ligne': 'Offline work',
+  'Près de la machine': 'Beside the machine',
+  'Deux formats': 'Two formats',
+  'S3 · 7 pouces': 'S3 · 7-inch',
+  'P4 · 7 pouces': 'P4 · 7-inch',
+  'La tâche continue hors ligne.': 'The job continues offline.',
+  'Le résultat remonte dès la reconnexion.': 'The result returns when reconnected.',
+  'Une tâche, un seul parcours': 'One job, one workflow',
+  'Du bureau à la dernière pièce.': 'From the desk to the final piece.',
+  'Sans ressaisie.': 'No duplicate entry.',
+  'UV Mate garde le fil entre la préparation, la production et le suivi. Chacun voit ce qu’il doit faire, là où il travaille.': 'UV Mate keeps preparation, production and tracking connected. Everyone sees what to do, where they work.',
+  'Sur votre iPhone': 'On your iPhone',
+  'Préparez le travail au calme.': 'Prepare the job away from the machine.',
+  'Support, quantité, recette et date : la tâche est prête avant d’arriver devant l’imprimante.': 'Material, quantity, recipe and date: the job is ready before you reach the printer.',
+  'Sur l’écran S3 ou P4': 'On the S3 or P4 display',
+  'Produisez sans garder le téléphone à côté.': 'Produce without keeping the phone nearby.',
+  'L’opérateur suit les étapes, compte les pièces et termine la tâche directement près de la machine, même hors ligne.': 'The operator follows the steps, counts pieces and completes the job beside the machine, even offline.',
+  'De retour sur l’iPhone': 'Back on the iPhone',
+  'Retrouvez le résultat, déjà enregistré.': 'Find the result already recorded.',
+  'Pièces terminées, consommation et historique reviennent dans l’app dès que l’iPhone retrouve le contrôleur.': 'Completed pieces, usage and history return to the app as soon as the iPhone reconnects to the controller.',
+  'Votre atelier dans la poche': 'Your workshop in your pocket',
+  'Les réponses utiles.': 'The answers that matter.',
+  'Avant que le problème arrive.': 'Before a problem happens.',
+  'Aujourd’hui': 'Today',
+  'Qu’est-ce que je dois faire maintenant ?': 'What should I do now?',
+  'Tâches, retards et maintenance apparaissent dès l’ouverture.': 'Jobs, delays and maintenance appear as soon as you open the app.',
+  'Avant la rupture': 'Before you run out',
+  'Est-ce qu’il me reste assez de matière ?': 'Do I have enough material left?',
+  'Quantités, réservations et seuils d’alerte restent visibles.': 'Quantities, reservations and low-stock thresholds stay visible.',
+  'Après production': 'After production',
+  'Est-ce que ce travail m’a vraiment rapporté ?': 'Did this job really make money?',
+  'Coûts, chiffre d’affaires et bénéfice sont réunis par tâche.': 'Costs, revenue and profit are grouped by job.',
+  'Aussi sur iPad': 'Also on iPad',
+  'Quand vous voulez voir tout l’atelier d’un coup.': 'When you want to see the whole workshop at once.',
+  'La même information, avec plus d’espace pour le planning, le stock et les tâches. La barre latérale garde chaque partie de l’atelier à portée de main.': 'The same information, with more room for schedules, inventory and jobs. The sidebar keeps every part of the workshop within reach.',
+  'avec synchronisation iCloud Pro': 'with Pro iCloud sync',
+  'Simple dès le départ': 'Simple from the start',
+  'Essayez gratuitement.': 'Try it free.',
+  'Passez à Pro une seule fois.': 'Upgrade to Pro once.',
+  'Pas d’abonnement et aucune donnée supprimée si vous restez sur la version gratuite.': 'No subscription, and no data is deleted if you stay on the free version.',
+  'Pour organiser un premier atelier et vérifier que UV Mate vous convient.': 'Organize your first workshop and see whether UV Mate fits your needs.',
+  'Stock, tâches, coûts et maintenance': 'Inventory, jobs, costs and maintenance',
+  'Pour synchroniser vos appareils et supprimer les limites de l’atelier.': 'Sync your devices and remove workshop limits.',
+  'Rapports PDF, Excel et CSV': 'PDF, Excel and CSV reports',
+  'Analyses et prévisions avancées': 'Advanced analytics and forecasts',
+  'Achat unique': 'One-time purchase',
+  'Bientôt sur l’App Store': 'Coming soon to the App Store',
+  'Ce qu’il faut savoir.': 'What you need to know.',
+  'Faut-il garder l’iPhone près de la machine ?': 'Must the iPhone stay near the machine?',
+  'Non. Une fois la tâche transmise, l’écran S3 ou P4 peut guider la production et enregistrer sa fin hors ligne. Les données reviennent dans UV Mate à la reconnexion.': 'No. Once sent, the S3 or P4 display can guide production and record completion offline. The data returns to UV Mate when reconnected.',
+  'Dois-je posséder un écran S3 ou P4 ?': 'Do I need an S3 or P4 display?',
+  'Non. L’app fonctionne seule sur iPhone, iPad et Mac. Les écrans S3 et P4 ajoutent le suivi autonome directement dans l’atelier.': 'No. The app works on its own on iPhone, iPad and Mac. S3 and P4 displays add standalone tracking directly in the workshop.',
+  'Non. UV Mate Pro coûte 14,99 € une seule fois, sans renouvellement mensuel ou annuel.': 'No. UV Mate Pro costs €14.99 once, with no monthly or yearly renewal.',
+  'Les données restent localement sur votre appareil. Avec Pro, vous pouvez activer la synchronisation privée iCloud entre vos appareils Apple.': 'Data stays locally on your device. With Pro, you can enable private iCloud sync across your Apple devices.',
+  'Votre prochain travail commence ici.': 'Your next job starts here.'
+});
+Object.assign(english, {
+  'Préparez vos tâches sur l’iPhone. Près de l’imprimante, un écran tactile basé sur ESP32-S3 ou ESP32-P4 affiche les instructions, compte les pièces et continue de fonctionner hors ligne.': 'Prepare jobs on your iPhone. Beside the printer, an ESP32-S3 or ESP32-P4 touchscreen shows instructions, counts pieces and keeps working offline.',
+  'Écran tactile d’atelier': 'Workshop touchscreen', 'À côté de l’imprimante': 'Beside the printer',
+  'Écran ESP32-S3': 'ESP32-S3 display', 'Écran ESP32-P4': 'ESP32-P4 display',
+  'La fiche de travail reste devant l’opérateur.': 'The job sheet stays in front of the operator.',
+  'Instructions, compteur de pièces et validation finale, même sans l’iPhone.': 'Instructions, piece counter and final confirmation, even without the iPhone.',
+  'Sur l’écran tactile près de l’imprimante': 'On the touchscreen beside the printer',
+  'L’opérateur voit la recette, suit les étapes, compte les pièces et termine le travail directement devant la machine, même hors ligne.': 'The operator sees the recipe, follows each step, counts pieces and completes the job at the machine, even offline.',
+  'Pièces terminées, consommation et historique reviennent automatiquement dans l’app dès que l’iPhone se reconnecte à l’écran.': 'Completed pieces, usage and history return automatically when the iPhone reconnects to the display.',
+  'À quoi sert l’écran placé près de l’imprimante ?': 'What is the display beside the printer for?',
+  'Il affiche la fiche du travail, les instructions, la recette et le compteur de pièces. L’opérateur peut avancer et terminer la tâche sans garder l’iPhone à côté.': 'It shows the job sheet, instructions, recipe and piece counter. The operator can complete the job without keeping the iPhone nearby.',
+  'Dois-je acheter cet écran pour utiliser UV Mate ?': 'Do I need to buy this display to use UV Mate?',
+  'Non. L’application fonctionne seule sur iPhone, iPad et Mac. L’écran d’atelier est une extension facultative pour travailler directement devant l’imprimante, y compris hors ligne. Deux plateformes sont compatibles : ESP32-S3 et ESP32-P4.': 'No. The app works by itself on iPhone, iPad and Mac. The workshop display is optional and supports offline work beside the printer. Two platforms are compatible: ESP32-S3 and ESP32-P4.'
+});
+
+Object.assign(german, {
+  'Comment ça marche': 'So funktioniert es', 'L’application': 'Die App', 'Les offres': 'Tarife',
+  'L’atelier avance.': 'Die Werkstatt arbeitet weiter.', 'Même sans votre iPhone.': 'Auch ohne Ihr iPhone.',
+  'Préparez vos tâches sur l’iPhone. Exécutez-les près de la machine sur un écran S3 ou P4. UV Mate réunit le suivi, le stock et les résultats sans double saisie.': 'Bereiten Sie Aufträge auf dem iPhone vor und führen Sie sie an der Maschine auf einem S3- oder P4-Display aus. UV Mate verbindet Fortschritt, Lager und Ergebnisse ohne doppelte Eingabe.',
+  'Voir le fonctionnement': 'Funktionsweise ansehen', 'Découvrir l’application': 'App entdecken', 'Travail hors ligne': 'Offline arbeiten',
+  'Près de la machine': 'An der Maschine', 'Deux formats': 'Zwei Formate', 'S3 · 7 pouces': 'S3 · 7 Zoll', 'P4 · 7 pouces': 'P4 · 7 Zoll', 'La tâche continue hors ligne.': 'Der Auftrag läuft offline weiter.', 'Le résultat remonte dès la reconnexion.': 'Das Ergebnis kommt bei der Verbindung zurück.',
+  'Une tâche, un seul parcours': 'Ein Auftrag, ein Ablauf', 'Du bureau à la dernière pièce.': 'Vom Schreibtisch bis zum letzten Teil.', 'Sans ressaisie.': 'Ohne doppelte Eingabe.',
+  'UV Mate garde le fil entre la préparation, la production et le suivi. Chacun voit ce qu’il doit faire, là où il travaille.': 'UV Mate verbindet Vorbereitung, Produktion und Auswertung. Jeder sieht dort, wo er arbeitet, was zu tun ist.',
+  'Sur votre iPhone': 'Auf Ihrem iPhone', 'Préparez le travail au calme.': 'Bereiten Sie den Auftrag in Ruhe vor.',
+  'Support, quantité, recette et date : la tâche est prête avant d’arriver devant l’imprimante.': 'Material, Menge, Rezept und Termin: Der Auftrag ist bereit, bevor Sie am Drucker stehen.',
+  'Sur l’écran S3 ou P4': 'Auf dem S3- oder P4-Display', 'Produisez sans garder le téléphone à côté.': 'Produzieren Sie ohne Telefon neben der Maschine.',
+  'L’opérateur suit les étapes, compte les pièces et termine la tâche directement près de la machine, même hors ligne.': 'Der Bediener folgt den Schritten, zählt Teile und beendet den Auftrag direkt an der Maschine – auch offline.',
+  'De retour sur l’iPhone': 'Zurück auf dem iPhone', 'Retrouvez le résultat, déjà enregistré.': 'Das Ergebnis ist bereits erfasst.',
+  'Pièces terminées, consommation et historique reviennent dans l’app dès que l’iPhone retrouve le contrôleur.': 'Fertige Teile, Verbrauch und Verlauf kehren in die App zurück, sobald sich das iPhone wieder verbindet.',
+  'Votre atelier dans la poche': 'Ihre Werkstatt in der Tasche', 'Les réponses utiles.': 'Die Antworten, die zählen.', 'Avant que le problème arrive.': 'Bevor ein Problem entsteht.',
+  'Aujourd’hui': 'Heute', 'Qu’est-ce que je dois faire maintenant ?': 'Was muss ich jetzt tun?', 'Tâches, retards et maintenance apparaissent dès l’ouverture.': 'Aufträge, Verzögerungen und Wartung erscheinen direkt beim Öffnen.',
+  'Avant la rupture': 'Vor dem Engpass', 'Est-ce qu’il me reste assez de matière ?': 'Habe ich noch genug Material?', 'Quantités, réservations et seuils d’alerte restent visibles.': 'Mengen, Reservierungen und Mindestbestände bleiben sichtbar.',
+  'Après production': 'Nach der Produktion', 'Est-ce que ce travail m’a vraiment rapporté ?': 'Hat sich dieser Auftrag wirklich gelohnt?', 'Coûts, chiffre d’affaires et bénéfice sont réunis par tâche.': 'Kosten, Umsatz und Gewinn werden pro Auftrag zusammengeführt.',
+  'Aussi sur iPad': 'Auch auf dem iPad', 'Quand vous voulez voir tout l’atelier d’un coup.': 'Wenn Sie die ganze Werkstatt auf einmal sehen möchten.',
+  'La même information, avec plus d’espace pour le planning, le stock et les tâches. La barre latérale garde chaque partie de l’atelier à portée de main.': 'Dieselben Informationen mit mehr Platz für Planung, Lager und Aufträge. Die Seitenleiste hält jeden Bereich griffbereit.',
+  'avec synchronisation iCloud Pro': 'mit Pro iCloud-Synchronisierung', 'Simple dès le départ': 'Von Anfang an einfach', 'Essayez gratuitement.': 'Kostenlos testen.', 'Passez à Pro une seule fois.': 'Einmalig auf Pro wechseln.',
+  'Pas d’abonnement et aucune donnée supprimée si vous restez sur la version gratuite.': 'Kein Abonnement und keine gelöschten Daten, wenn Sie kostenlos bleiben.',
+  'Pour organiser un premier atelier et vérifier que UV Mate vous convient.': 'Organisieren Sie Ihre erste Werkstatt und testen Sie, ob UV Mate passt.', 'Stock, tâches, coûts et maintenance': 'Lager, Aufträge, Kosten und Wartung',
+  'Pour synchroniser vos appareils et supprimer les limites de l’atelier.': 'Synchronisieren Sie Ihre Geräte und heben Sie Werkstattlimits auf.', 'Rapports PDF, Excel et CSV': 'PDF-, Excel- und CSV-Berichte', 'Analyses et prévisions avancées': 'Erweiterte Analysen und Prognosen',
+  'Achat unique': 'Einmalkauf', 'Bientôt sur l’App Store': 'Bald im App Store', 'Ce qu’il faut savoir.': 'Was Sie wissen sollten.',
+  'Faut-il garder l’iPhone près de la machine ?': 'Muss das iPhone an der Maschine bleiben?', 'Non. Une fois la tâche transmise, l’écran S3 ou P4 peut guider la production et enregistrer sa fin hors ligne. Les données reviennent dans UV Mate à la reconnexion.': 'Nein. Nach der Übertragung führt das S3- oder P4-Display offline durch die Produktion und speichert den Abschluss. Bei der Verbindung kommen die Daten zurück.',
+  'Dois-je posséder un écran S3 ou P4 ?': 'Benötige ich ein S3- oder P4-Display?', 'Non. L’app fonctionne seule sur iPhone, iPad et Mac. Les écrans S3 et P4 ajoutent le suivi autonome directement dans l’atelier.': 'Nein. Die App funktioniert allein auf iPhone, iPad und Mac. S3- und P4-Displays ergänzen die autonome Verfolgung in der Werkstatt.',
+  'Non. UV Mate Pro coûte 14,99 € une seule fois, sans renouvellement mensuel ou annuel.': 'Nein. UV Mate Pro kostet einmalig 14,99 €, ohne monatliche oder jährliche Verlängerung.', 'Les données restent localement sur votre appareil. Avec Pro, vous pouvez activer la synchronisation privée iCloud entre vos appareils Apple.': 'Die Daten bleiben lokal auf Ihrem Gerät. Mit Pro können Sie die private iCloud-Synchronisierung aktivieren.',
+  'Votre prochain travail commence ici.': 'Ihr nächster Auftrag beginnt hier.'
+});
+Object.assign(german, {
+  'Préparez vos tâches sur l’iPhone. Près de l’imprimante, un écran tactile basé sur ESP32-S3 ou ESP32-P4 affiche les instructions, compte les pièces et continue de fonctionner hors ligne.': 'Bereiten Sie Aufträge auf dem iPhone vor. Neben dem Drucker zeigt ein ESP32-S3- oder ESP32-P4-Touchscreen Anweisungen und Stückzahlen und arbeitet offline weiter.',
+  'Écran tactile d’atelier': 'Werkstatt-Touchscreen', 'À côté de l’imprimante': 'Neben dem Drucker', 'Écran ESP32-S3': 'ESP32-S3-Display', 'Écran ESP32-P4': 'ESP32-P4-Display',
+  'La fiche de travail reste devant l’opérateur.': 'Das Auftragsblatt bleibt beim Bediener.', 'Instructions, compteur de pièces et validation finale, même sans l’iPhone.': 'Anweisungen, Stückzähler und Abschluss auch ohne iPhone.',
+  'Sur l’écran tactile près de l’imprimante': 'Auf dem Touchscreen neben dem Drucker', 'L’opérateur voit la recette, suit les étapes, compte les pièces et termine le travail directement devant la machine, même hors ligne.': 'Der Bediener sieht das Rezept, folgt den Schritten, zählt Teile und beendet den Auftrag direkt an der Maschine – auch offline.',
+  'Pièces terminées, consommation et historique reviennent automatiquement dans l’app dès que l’iPhone se reconnecte à l’écran.': 'Fertige Teile, Verbrauch und Verlauf kehren automatisch zurück, sobald sich das iPhone wieder mit dem Display verbindet.',
+  'À quoi sert l’écran placé près de l’imprimante ?': 'Wozu dient das Display neben dem Drucker?', 'Il affiche la fiche du travail, les instructions, la recette et le compteur de pièces. L’opérateur peut avancer et terminer la tâche sans garder l’iPhone à côté.': 'Es zeigt Auftragsblatt, Anweisungen, Rezept und Stückzähler. Der Bediener kann den Auftrag ohne iPhone daneben abschließen.',
+  'Dois-je acheter cet écran pour utiliser UV Mate ?': 'Muss ich dieses Display kaufen?', 'Non. L’application fonctionne seule sur iPhone, iPad et Mac. L’écran d’atelier est une extension facultative pour travailler directement devant l’imprimante, y compris hors ligne. Deux plateformes sont compatibles : ESP32-S3 et ESP32-P4.': 'Nein. Die App funktioniert allein auf iPhone, iPad und Mac. Das Werkstatt-Display ist optional und arbeitet auch offline. Kompatibel sind ESP32-S3 und ESP32-P4.'
+});
+
+Object.assign(spanish, {
+  'Comment ça marche': 'Cómo funciona', 'L’application': 'La aplicación', 'Les offres': 'Planes',
+  'L’atelier avance.': 'El taller sigue avanzando.', 'Même sans votre iPhone.': 'Incluso sin tu iPhone.',
+  'Préparez vos tâches sur l’iPhone. Exécutez-les près de la machine sur un écran S3 ou P4. UV Mate réunit le suivi, le stock et les résultats sans double saisie.': 'Prepara los trabajos en el iPhone y ejecútalos junto a la máquina en una pantalla S3 o P4. UV Mate reúne seguimiento, stock y resultados sin duplicar datos.',
+  'Voir le fonctionnement': 'Ver cómo funciona', 'Découvrir l’application': 'Descubrir la app', 'Travail hors ligne': 'Trabajo sin conexión',
+  'Près de la machine': 'Junto a la máquina', 'Deux formats': 'Dos formatos', 'S3 · 7 pouces': 'S3 · 7 pulgadas', 'P4 · 7 pouces': 'P4 · 7 pulgadas', 'La tâche continue hors ligne.': 'El trabajo continúa sin conexión.', 'Le résultat remonte dès la reconnexion.': 'El resultado vuelve al reconectar.',
+  'Une tâche, un seul parcours': 'Un trabajo, un solo proceso', 'Du bureau à la dernière pièce.': 'Del escritorio a la última pieza.', 'Sans ressaisie.': 'Sin volver a introducir datos.',
+  'UV Mate garde le fil entre la préparation, la production et le suivi. Chacun voit ce qu’il doit faire, là où il travaille.': 'UV Mate conecta preparación, producción y seguimiento. Cada persona ve lo que debe hacer donde trabaja.',
+  'Sur votre iPhone': 'En tu iPhone', 'Préparez le travail au calme.': 'Prepara el trabajo con calma.', 'Support, quantité, recette et date : la tâche est prête avant d’arriver devant l’imprimante.': 'Material, cantidad, receta y fecha: el trabajo está listo antes de llegar a la impresora.',
+  'Sur l’écran S3 ou P4': 'En la pantalla S3 o P4', 'Produisez sans garder le téléphone à côté.': 'Produce sin tener el teléfono al lado.', 'L’opérateur suit les étapes, compte les pièces et termine la tâche directement près de la machine, même hors ligne.': 'El operario sigue los pasos, cuenta las piezas y termina el trabajo junto a la máquina, incluso sin conexión.',
+  'De retour sur l’iPhone': 'De vuelta en el iPhone', 'Retrouvez le résultat, déjà enregistré.': 'Encuentra el resultado ya registrado.', 'Pièces terminées, consommation et historique reviennent dans l’app dès que l’iPhone retrouve le contrôleur.': 'Las piezas terminadas, el consumo y el historial vuelven a la app al reconectar el iPhone con el controlador.',
+  'Votre atelier dans la poche': 'Tu taller en el bolsillo', 'Les réponses utiles.': 'Las respuestas que importan.', 'Avant que le problème arrive.': 'Antes de que aparezca el problema.',
+  'Aujourd’hui': 'Hoy', 'Qu’est-ce que je dois faire maintenant ?': '¿Qué debo hacer ahora?', 'Tâches, retards et maintenance apparaissent dès l’ouverture.': 'Trabajos, retrasos y mantenimiento aparecen al abrir la app.',
+  'Avant la rupture': 'Antes de quedarse sin stock', 'Est-ce qu’il me reste assez de matière ?': '¿Me queda suficiente material?', 'Quantités, réservations et seuils d’alerte restent visibles.': 'Cantidades, reservas y alertas de stock permanecen visibles.',
+  'Après production': 'Después de producir', 'Est-ce que ce travail m’a vraiment rapporté ?': '¿Este trabajo ha sido realmente rentable?', 'Coûts, chiffre d’affaires et bénéfice sont réunis par tâche.': 'Costes, ingresos y beneficio se agrupan por trabajo.',
+  'Aussi sur iPad': 'También en iPad', 'Quand vous voulez voir tout l’atelier d’un coup.': 'Cuando quieres ver todo el taller de un vistazo.', 'La même information, avec plus d’espace pour le planning, le stock et les tâches. La barre latérale garde chaque partie de l’atelier à portée de main.': 'La misma información, con más espacio para planificación, stock y trabajos. La barra lateral mantiene todo el taller al alcance.',
+  'avec synchronisation iCloud Pro': 'con sincronización iCloud Pro', 'Simple dès le départ': 'Sencillo desde el principio', 'Essayez gratuitement.': 'Pruébalo gratis.', 'Passez à Pro une seule fois.': 'Pásate a Pro una sola vez.', 'Pas d’abonnement et aucune donnée supprimée si vous restez sur la version gratuite.': 'Sin suscripción y sin borrar datos si sigues con la versión gratuita.',
+  'Pour organiser un premier atelier et vérifier que UV Mate vous convient.': 'Organiza tu primer taller y comprueba si UV Mate encaja contigo.', 'Stock, tâches, coûts et maintenance': 'Stock, trabajos, costes y mantenimiento', 'Pour synchroniser vos appareils et supprimer les limites de l’atelier.': 'Sincroniza tus dispositivos y elimina los límites del taller.', 'Rapports PDF, Excel et CSV': 'Informes PDF, Excel y CSV', 'Analyses et prévisions avancées': 'Análisis y previsiones avanzadas',
+  'Achat unique': 'Compra única', 'Bientôt sur l’App Store': 'Próximamente en App Store', 'Ce qu’il faut savoir.': 'Lo que debes saber.',
+  'Faut-il garder l’iPhone près de la machine ?': '¿Hay que dejar el iPhone junto a la máquina?', 'Non. Une fois la tâche transmise, l’écran S3 ou P4 peut guider la production et enregistrer sa fin hors ligne. Les données reviennent dans UV Mate à la reconnexion.': 'No. Una vez enviado, la pantalla S3 o P4 guía la producción y registra el final sin conexión. Los datos vuelven a UV Mate al reconectar.',
+  'Dois-je posséder un écran S3 ou P4 ?': '¿Necesito una pantalla S3 o P4?', 'Non. L’app fonctionne seule sur iPhone, iPad et Mac. Les écrans S3 et P4 ajoutent le suivi autonome directement dans l’atelier.': 'No. La app funciona sola en iPhone, iPad y Mac. Las pantallas S3 y P4 añaden seguimiento autónomo en el taller.',
+  'Non. UV Mate Pro coûte 14,99 € une seule fois, sans renouvellement mensuel ou annuel.': 'No. UV Mate Pro cuesta 14,99 € una sola vez, sin renovación mensual ni anual.', 'Les données restent localement sur votre appareil. Avec Pro, vous pouvez activer la synchronisation privée iCloud entre vos appareils Apple.': 'Los datos permanecen en tu dispositivo. Con Pro puedes activar la sincronización privada de iCloud.',
+  'Votre prochain travail commence ici.': 'Tu próximo trabajo empieza aquí.'
+});
+Object.assign(spanish, {
+  'Préparez vos tâches sur l’iPhone. Près de l’imprimante, un écran tactile basé sur ESP32-S3 ou ESP32-P4 affiche les instructions, compte les pièces et continue de fonctionner hors ligne.': 'Prepara los trabajos en el iPhone. Junto a la impresora, una pantalla táctil ESP32-S3 o ESP32-P4 muestra instrucciones, cuenta piezas y sigue funcionando sin conexión.',
+  'Écran tactile d’atelier': 'Pantalla táctil de taller', 'À côté de l’imprimante': 'Junto a la impresora', 'Écran ESP32-S3': 'Pantalla ESP32-S3', 'Écran ESP32-P4': 'Pantalla ESP32-P4',
+  'La fiche de travail reste devant l’opérateur.': 'La ficha de trabajo permanece ante el operario.', 'Instructions, compteur de pièces et validation finale, même sans l’iPhone.': 'Instrucciones, contador y validación final, incluso sin el iPhone.',
+  'Sur l’écran tactile près de l’imprimante': 'En la pantalla táctil junto a la impresora', 'L’opérateur voit la recette, suit les étapes, compte les pièces et termine le travail directement devant la machine, même hors ligne.': 'El operario ve la receta, sigue los pasos, cuenta las piezas y termina el trabajo ante la máquina, incluso sin conexión.',
+  'Pièces terminées, consommation et historique reviennent automatiquement dans l’app dès que l’iPhone se reconnecte à l’écran.': 'Las piezas terminadas, el consumo y el historial vuelven automáticamente cuando el iPhone se conecta de nuevo a la pantalla.',
+  'À quoi sert l’écran placé près de l’imprimante ?': '¿Para qué sirve la pantalla junto a la impresora?', 'Il affiche la fiche du travail, les instructions, la recette et le compteur de pièces. L’opérateur peut avancer et terminer la tâche sans garder l’iPhone à côté.': 'Muestra la ficha, las instrucciones, la receta y el contador. El operario puede terminar el trabajo sin dejar el iPhone al lado.',
+  'Dois-je acheter cet écran pour utiliser UV Mate ?': '¿Necesito comprar esta pantalla?', 'Non. L’application fonctionne seule sur iPhone, iPad et Mac. L’écran d’atelier est une extension facultative pour travailler directement devant l’imprimante, y compris hors ligne. Deux plateformes sont compatibles : ESP32-S3 et ESP32-P4.': 'No. La app funciona sola en iPhone, iPad y Mac. La pantalla de taller es opcional y también funciona sin conexión. Es compatible con ESP32-S3 y ESP32-P4.'
+});
+
+Object.assign(english, {
+  'Inclus avec UV Mate Pro': 'Included with UV Mate Pro',
+  'Avec UV Mate Pro': 'With UV Mate Pro',
+  'Un écran tactile directement près de l’imprimante.': 'A touchscreen right beside the printer.',
+  'L’opérateur voit la recette, suit les étapes, compte les pièces et termine le travail devant la machine, même hors ligne.': 'The operator sees the recipe, follows each step, counts pieces and completes the job at the machine, even offline.',
+  'Connexion aux écrans ESP32-S3 et ESP32-P4 incluse dans la version Pro.': 'Connection to ESP32-S3 and ESP32-P4 displays is included with Pro.',
+  'Pour synchroniser vos appareils et piloter la production depuis un écran placé près de l’imprimante.': 'Sync your devices and control production from a display beside the printer.',
+  'Connexion aux écrans ESP32-S3 et ESP32-P4': 'Connection to ESP32-S3 and ESP32-P4 displays',
+  'Travail et validation hors ligne sur ces écrans': 'Offline work and completion on these displays',
+  'Non. L’application fonctionne seule sur iPhone, iPad et Mac. Avec UV Mate Pro, vous pouvez en plus connecter un écran d’atelier ESP32-S3 ou ESP32-P4 pour travailler directement devant l’imprimante, y compris hors ligne.': 'No. The app works by itself on iPhone, iPad and Mac. With UV Mate Pro, you can also connect an ESP32-S3 or ESP32-P4 workshop display and work beside the printer, even offline.'
+});
+Object.assign(german, {
+  'Inclus avec UV Mate Pro': 'In UV Mate Pro enthalten', 'Avec UV Mate Pro': 'Mit UV Mate Pro',
+  'Un écran tactile directement près de l’imprimante.': 'Ein Touchscreen direkt neben dem Drucker.',
+  'L’opérateur voit la recette, suit les étapes, compte les pièces et termine le travail devant la machine, même hors ligne.': 'Der Bediener sieht das Rezept, folgt den Schritten, zählt Teile und beendet den Auftrag an der Maschine – auch offline.',
+  'Connexion aux écrans ESP32-S3 et ESP32-P4 incluse dans la version Pro.': 'Die Verbindung zu ESP32-S3- und ESP32-P4-Displays ist in Pro enthalten.',
+  'Pour synchroniser vos appareils et piloter la production depuis un écran placé près de l’imprimante.': 'Synchronisieren Sie Ihre Geräte und steuern Sie die Produktion über ein Display am Drucker.',
+  'Connexion aux écrans ESP32-S3 et ESP32-P4': 'Verbindung zu ESP32-S3- und ESP32-P4-Displays', 'Travail et validation hors ligne sur ces écrans': 'Offline arbeiten und abschließen auf diesen Displays',
+  'Non. L’application fonctionne seule sur iPhone, iPad et Mac. Avec UV Mate Pro, vous pouvez en plus connecter un écran d’atelier ESP32-S3 ou ESP32-P4 pour travailler directement devant l’imprimante, y compris hors ligne.': 'Nein. Die App funktioniert allein auf iPhone, iPad und Mac. Mit UV Mate Pro können Sie zusätzlich ein ESP32-S3- oder ESP32-P4-Werkstatt-Display verbinden und auch offline am Drucker arbeiten.'
+});
+Object.assign(spanish, {
+  'Inclus avec UV Mate Pro': 'Incluido con UV Mate Pro', 'Avec UV Mate Pro': 'Con UV Mate Pro',
+  'Un écran tactile directement près de l’imprimante.': 'Una pantalla táctil junto a la impresora.',
+  'L’opérateur voit la recette, suit les étapes, compte les pièces et termine le travail devant la machine, même hors ligne.': 'El operario ve la receta, sigue los pasos, cuenta las piezas y termina el trabajo ante la máquina, incluso sin conexión.',
+  'Connexion aux écrans ESP32-S3 et ESP32-P4 incluse dans la version Pro.': 'La conexión con pantallas ESP32-S3 y ESP32-P4 está incluida en Pro.',
+  'Pour synchroniser vos appareils et piloter la production depuis un écran placé près de l’imprimante.': 'Sincroniza tus dispositivos y controla la producción desde una pantalla junto a la impresora.',
+  'Connexion aux écrans ESP32-S3 et ESP32-P4': 'Conexión con pantallas ESP32-S3 y ESP32-P4', 'Travail et validation hors ligne sur ces écrans': 'Trabajo y validación sin conexión en estas pantallas',
+  'Non. L’application fonctionne seule sur iPhone, iPad et Mac. Avec UV Mate Pro, vous pouvez en plus connecter un écran d’atelier ESP32-S3 ou ESP32-P4 pour travailler directement devant l’imprimante, y compris hors ligne.': 'No. La app funciona sola en iPhone, iPad y Mac. Con UV Mate Pro también puedes conectar una pantalla de taller ESP32-S3 o ESP32-P4 y trabajar junto a la impresora, incluso sin conexión.'
+});
+
 const englishAttributes = {
   'UV Mate, accueil': 'UV Mate, home',
   'Navigation principale': 'Main navigation',
@@ -530,6 +759,7 @@ const englishAttributes = {
   'Choisir la langue': 'Choose language',
   'Points clés': 'Key benefits',
   'Aperçu de UV Mate sur iPhone et iPad': 'UV Mate preview on iPhone and iPad',
+  'Pilotage de l’atelier depuis l’iPhone avec les contrôleurs S3 et P4': 'Workshop control from iPhone with S3 and P4 controllers',
   'Tableau de bord de l’atelier UV Mate sur iPad': 'UV Mate workshop dashboard on iPad',
   'Tableau de bord UV Mate sur iPhone': 'UV Mate dashboard on iPhone',
   'Écran d’accueil de l’atelier UV Mate': 'UV Mate workshop home screen',
@@ -546,6 +776,7 @@ const germanAttributes = {
   'Choisir la langue': 'Sprache auswählen',
   'Points clés': 'Wichtigste Vorteile',
   'Aperçu de UV Mate sur iPhone et iPad': 'Vorschau von UV Mate auf iPhone und iPad',
+  'Pilotage de l’atelier depuis l’iPhone avec les contrôleurs S3 et P4': 'Werkstattsteuerung vom iPhone mit S3- und P4-Controllern',
   'Tableau de bord de l’atelier UV Mate sur iPad': 'UV-Mate-Werkstattübersicht auf dem iPad',
   'Tableau de bord UV Mate sur iPhone': 'UV-Mate-Übersicht auf dem iPhone',
   'Écran d’accueil de l’atelier UV Mate': 'Startbildschirm der UV-Mate-Werkstatt',
@@ -562,6 +793,7 @@ const spanishAttributes = {
   'Choisir la langue': 'Elegir idioma',
   'Points clés': 'Ventajas principales',
   'Aperçu de UV Mate sur iPhone et iPad': 'Vista previa de UV Mate en iPhone y iPad',
+  'Pilotage de l’atelier depuis l’iPhone avec les contrôleurs S3 et P4': 'Control del taller desde el iPhone con controladores S3 y P4',
   'Tableau de bord de l’atelier UV Mate sur iPad': 'Panel del taller UV Mate en iPad',
   'Tableau de bord UV Mate sur iPhone': 'Panel de UV Mate en iPhone',
   'Écran d’accueil de l’atelier UV Mate': 'Pantalla de inicio del taller UV Mate',
@@ -573,20 +805,20 @@ const spanishAttributes = {
 
 const metadata = {
   fr: {
-    title: 'UV Mate — L’atelier UV, enfin sous contrôle',
-    description: 'UV Mate réunit stock, travaux, recettes, maintenance et rentabilité de votre atelier d’impression UV sur iPhone, iPad et Mac.'
+    title: 'UV Mate — De l’iPhone à la machine',
+    description: 'UV Mate relie votre iPhone à un écran tactile placé près de l’imprimante : préparez les tâches, produisez hors ligne et récupérez automatiquement le suivi.'
   },
   en: {
-    title: 'UV Mate — Your UV workshop, finally under control',
-    description: 'UV Mate brings inventory, jobs, recipes, maintenance and profitability together for your UV printing workshop on iPhone, iPad and Mac.'
+    title: 'UV Mate — From iPhone to machine',
+    description: 'UV Mate connects your iPhone to an ESP32-S3 or ESP32-P4 workshop touchscreen for offline production beside the printer.'
   },
   de: {
-    title: 'UV Mate — Ihre UV-Werkstatt, endlich unter Kontrolle',
-    description: 'UV Mate vereint Lager, Aufträge, Rezepte, Wartung und Rentabilität Ihrer UV-Druckwerkstatt auf iPhone, iPad und Mac.'
+    title: 'UV Mate — Vom iPhone zur Maschine',
+    description: 'UV Mate verbindet Ihr iPhone mit einem ESP32-S3- oder ESP32-P4-Werkstatt-Touchscreen für die Offline-Produktion am Drucker.'
   },
   es: {
-    title: 'UV Mate — Tu taller UV, por fin bajo control',
-    description: 'UV Mate reúne stock, trabajos, recetas, mantenimiento y rentabilidad de tu taller de impresión UV en iPhone, iPad y Mac.'
+    title: 'UV Mate — Del iPhone a la máquina',
+    description: 'UV Mate conecta tu iPhone con una pantalla táctil de taller ESP32-S3 o ESP32-P4 para producir sin conexión junto a la impresora.'
   }
 };
 
