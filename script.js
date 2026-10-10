@@ -128,7 +128,7 @@ const english = {
   'Gratuit': 'Free',
   'Pour démarrer': 'To get started',
   'Le plus complet': 'Most complete',
-  '14,99 € · une fois': '€14.99 · one time',
+  '7,99 € · une fois': '€7.99 · one time',
   'Imprimantes actives': 'Active printers',
   'Profils et suivi par machine': 'Profiles and tracking per machine',
   'Illimitées': 'Unlimited',
@@ -162,7 +162,7 @@ const english = {
   'UV Mate Pro': 'UV Mate Pro',
   'Votre atelier, sans limites.': 'Your workshop, without limits.',
   'Pour gagner du temps, travailler sur tous vos appareils et accompagner votre croissance.': 'Save time, work across all your devices and support your growth.',
-  '14,99 €': '€14.99',
+  '7,99 €': '€7.99',
   'achat unique': 'one-time purchase',
   'Imprimantes, modèles et tâches illimités': 'Unlimited printers, templates and jobs',
   'Scans illimités': 'Unlimited scans',
@@ -175,8 +175,8 @@ const english = {
   'Questions fréquentes': 'Frequently asked questions',
   'Avant de vous lancer.': 'Before you get started.',
   'Le modèle est volontairement simple : une app utile gratuitement, un seul achat pour aller plus loin.': 'The model is intentionally simple: a useful free app, and one purchase to go further.',
-  'UV Mate Pro est-il un abonnement ?': 'Is UV Mate Pro a subscription?',
-  'Non. UV Mate Pro coûte 14,99 € une seule fois. Il n’y a aucun renouvellement mensuel ou annuel.': 'No. UV Mate Pro costs €14.99 once. There is no monthly or yearly renewal.',
+  'UV Mate est-il un abonnement ?': 'Is UV Mate a subscription?',
+  'Non. UV Mate coûte 7,99 € une seule fois. Il n’y a aucun renouvellement mensuel ou annuel.': 'No. UV Mate costs €7.99 once. There is no monthly or yearly renewal.',
   'Que se passe-t-il si j’atteins une limite gratuite ?': 'What happens when I reach a free limit?',
   'Vos éléments existants restent accessibles et modifiables. Seule la création au-delà de la limite est suspendue jusqu’à ce qu’une place se libère ou que vous passiez à Pro.': 'Your existing items remain accessible and editable. Only creating beyond the limit is paused until a slot becomes available or you upgrade to Pro.',
   'Où sont stockées mes données ?': 'Where is my data stored?',
@@ -301,7 +301,7 @@ const german = {
   'Gratuit': 'Kostenlos',
   'Pour démarrer': 'Für den Einstieg',
   'Le plus complet': 'Am umfangreichsten',
-  '14,99 € · une fois': '14,99 € · einmalig',
+  '7,99 € · une fois': '7,99 € · einmalig',
   'Imprimantes actives': 'Aktive Drucker',
   'Profils et suivi par machine': 'Profile und Verlauf pro Maschine',
   'Illimitées': 'Unbegrenzt',
@@ -334,7 +334,7 @@ const german = {
   'Être informé du lancement': 'Über den Start informieren',
   'Votre atelier, sans limites.': 'Ihre Werkstatt, ohne Grenzen.',
   'Pour gagner du temps, travailler sur tous vos appareils et accompagner votre croissance.': 'Zeit sparen, auf allen Geräten arbeiten und mit der Werkstatt wachsen.',
-  '14,99 €': '14,99 €',
+  '7,99 €': '7,99 €',
   'achat unique': 'einmaliger Kauf',
   'Imprimantes, modèles et tâches illimités': 'Unbegrenzte Drucker, Vorlagen und Aufträge',
   'Scans illimités': 'Unbegrenzte Scans',
@@ -347,8 +347,8 @@ const german = {
   'Questions fréquentes': 'Häufige Fragen',
   'Avant de vous lancer.': 'Bevor Sie starten.',
   'Le modèle est volontairement simple : une app utile gratuitement, un seul achat pour aller plus loin.': 'Das Modell ist bewusst einfach: eine nützliche kostenlose App und ein einmaliger Kauf für mehr Möglichkeiten.',
-  'UV Mate Pro est-il un abonnement ?': 'Ist UV Mate Pro ein Abonnement?',
-  'Non. UV Mate Pro coûte 14,99 € une seule fois. Il n’y a aucun renouvellement mensuel ou annuel.': 'Nein. UV Mate Pro kostet einmalig 14,99 €. Es gibt keine monatliche oder jährliche Verlängerung.',
+  'UV Mate est-il un abonnement ?': 'Ist UV Mate ein Abonnement?',
+  'Non. UV Mate coûte 7,99 € une seule fois. Il n’y a aucun renouvellement mensuel ou annuel.': 'Nein. UV Mate kostet einmalig 7,99 €. Es gibt keine monatliche oder jährliche Verlängerung.',
   'Que se passe-t-il si j’atteins une limite gratuite ?': 'Was passiert, wenn ich eine kostenlose Grenze erreiche?',
   'Vos éléments existants restent accessibles et modifiables. Seule la création au-delà de la limite est suspendue jusqu’à ce qu’une place se libère ou que vous passiez à Pro.': 'Vorhandene Inhalte bleiben zugänglich und bearbeitbar. Nur das Erstellen über die Grenze hinaus pausiert, bis ein Platz frei wird oder Sie zu Pro wechseln.',
   'Où sont stockées mes données ?': 'Wo werden meine Daten gespeichert?',
@@ -473,7 +473,7 @@ const spanish = {
   'Gratuit': 'Gratis',
   'Pour démarrer': 'Para empezar',
   'Le plus complet': 'El más completo',
-  '14,99 € · une fois': '14,99 € · un solo pago',
+  '7,99 € · une fois': '7,99 € · un solo pago',
   'Imprimantes actives': 'Impresoras activas',
   'Profils et suivi par machine': 'Perfiles y seguimiento por máquina',
   'Illimitées': 'Ilimitadas',
@@ -506,7 +506,7 @@ const spanish = {
   'Être informé du lancement': 'Recibir noticias del lanzamiento',
   'Votre atelier, sans limites.': 'Tu taller, sin límites.',
   'Pour gagner du temps, travailler sur tous vos appareils et accompagner votre croissance.': 'Ahorra tiempo, trabaja en todos tus dispositivos y acompaña el crecimiento del taller.',
-  '14,99 €': '14,99 €',
+  '7,99 €': '7,99 €',
   'achat unique': 'pago único',
   'Imprimantes, modèles et tâches illimités': 'Impresoras, plantillas y trabajos ilimitados',
   'Scans illimités': 'Escaneos ilimitados',
@@ -519,8 +519,8 @@ const spanish = {
   'Questions fréquentes': 'Preguntas frecuentes',
   'Avant de vous lancer.': 'Antes de empezar.',
   'Le modèle est volontairement simple : une app utile gratuitement, un seul achat pour aller plus loin.': 'El modelo es sencillo a propósito: una app útil gratis y un solo pago para llegar más lejos.',
-  'UV Mate Pro est-il un abonnement ?': '¿UV Mate Pro es una suscripción?',
-  'Non. UV Mate Pro coûte 14,99 € une seule fois. Il n’y a aucun renouvellement mensuel ou annuel.': 'No. UV Mate Pro cuesta 14,99 € una sola vez. No hay renovación mensual ni anual.',
+  'UV Mate est-il un abonnement ?': '¿UV Mate es una suscripción?',
+  'Non. UV Mate coûte 7,99 € une seule fois. Il n’y a aucun renouvellement mensuel ou annuel.': 'No. UV Mate cuesta 7,99 € una sola vez. No hay renovación mensual ni anual.',
   'Que se passe-t-il si j’atteins une limite gratuite ?': '¿Qué ocurre si alcanzo un límite gratuito?',
   'Vos éléments existants restent accessibles et modifiables. Seule la création au-delà de la limite est suspendue jusqu’à ce qu’une place se libère ou que vous passiez à Pro.': 'Tus elementos existentes siguen accesibles y editables. Solo se pausa la creación por encima del límite hasta liberar espacio o pasar a Pro.',
   'Où sont stockées mes données ?': '¿Dónde se guardan mis datos?',
@@ -612,11 +612,11 @@ Object.assign(english, {
   'Aussi sur iPad': 'Also on iPad',
   'Quand vous voulez voir tout l’atelier d’un coup.': 'When you want to see the whole workshop at once.',
   'La même information, avec plus d’espace pour le planning, le stock et les tâches. La barre latérale garde chaque partie de l’atelier à portée de main.': 'The same information, with more room for schedules, inventory and jobs. The sidebar keeps every part of the workshop within reach.',
-  'avec synchronisation iCloud Pro': 'with Pro iCloud sync',
+  'avec synchronisation iCloud': 'with iCloud sync',
   'Simple dès le départ': 'Simple from the start',
-  'Essayez gratuitement.': 'Try it free.',
-  'Passez à Pro une seule fois.': 'Upgrade to Pro once.',
-  'Pas d’abonnement et aucune donnée supprimée si vous restez sur la version gratuite.': 'No subscription, and no data is deleted if you stay on the free version.',
+  'Un achat unique.': 'One-time purchase.',
+  'Tout l’atelier inclus.': 'The whole workshop included.',
+  'Pas d’abonnement. iPhone, iPad, Mac, synchronisation iCloud et écrans ESP32 inclus.': 'No subscription. iPhone, iPad, Mac, iCloud sync and ESP32 displays included.',
   'Pour organiser un premier atelier et vérifier que UV Mate vous convient.': 'Organize your first workshop and see whether UV Mate fits your needs.',
   'Stock, tâches, coûts et maintenance': 'Inventory, jobs, costs and maintenance',
   'Pour synchroniser vos appareils et supprimer les limites de l’atelier.': 'Sync your devices and remove workshop limits.',
@@ -629,8 +629,8 @@ Object.assign(english, {
   'Non. Une fois la tâche transmise, l’écran S3 ou P4 peut guider la production et enregistrer sa fin hors ligne. Les données reviennent dans UV Mate à la reconnexion.': 'No. Once sent, the S3 or P4 display can guide production and record completion offline. The data returns to UV Mate when reconnected.',
   'Dois-je posséder un écran S3 ou P4 ?': 'Do I need an S3 or P4 display?',
   'Non. L’app fonctionne seule sur iPhone, iPad et Mac. Les écrans S3 et P4 ajoutent le suivi autonome directement dans l’atelier.': 'No. The app works on its own on iPhone, iPad and Mac. S3 and P4 displays add standalone tracking directly in the workshop.',
-  'Non. UV Mate Pro coûte 14,99 € une seule fois, sans renouvellement mensuel ou annuel.': 'No. UV Mate Pro costs €14.99 once, with no monthly or yearly renewal.',
-  'Les données restent localement sur votre appareil. Avec Pro, vous pouvez activer la synchronisation privée iCloud entre vos appareils Apple.': 'Data stays locally on your device. With Pro, you can enable private iCloud sync across your Apple devices.',
+  'Non. UV Mate coûte 7,99 € une seule fois, sans renouvellement mensuel ou annuel.': 'No. UV Mate costs €7.99 once, with no monthly or yearly renewal.',
+  'Les données restent localement sur votre appareil. Vous pouvez activer la synchronisation privée iCloud entre vos appareils Apple.': 'Data stays locally on your device. You can enable private iCloud sync across your Apple devices.',
   'Votre prochain travail commence ici.': 'Your next job starts here.'
 });
 Object.assign(english, {
@@ -668,14 +668,14 @@ Object.assign(german, {
   'Après production': 'Nach der Produktion', 'Est-ce que ce travail m’a vraiment rapporté ?': 'Hat sich dieser Auftrag wirklich gelohnt?', 'Coûts, chiffre d’affaires et bénéfice sont réunis par tâche.': 'Kosten, Umsatz und Gewinn werden pro Auftrag zusammengeführt.',
   'Aussi sur iPad': 'Auch auf dem iPad', 'Quand vous voulez voir tout l’atelier d’un coup.': 'Wenn Sie die ganze Werkstatt auf einmal sehen möchten.',
   'La même information, avec plus d’espace pour le planning, le stock et les tâches. La barre latérale garde chaque partie de l’atelier à portée de main.': 'Dieselben Informationen mit mehr Platz für Planung, Lager und Aufträge. Die Seitenleiste hält jeden Bereich griffbereit.',
-  'avec synchronisation iCloud Pro': 'mit Pro iCloud-Synchronisierung', 'Simple dès le départ': 'Von Anfang an einfach', 'Essayez gratuitement.': 'Kostenlos testen.', 'Passez à Pro une seule fois.': 'Einmalig auf Pro wechseln.',
-  'Pas d’abonnement et aucune donnée supprimée si vous restez sur la version gratuite.': 'Kein Abonnement und keine gelöschten Daten, wenn Sie kostenlos bleiben.',
+  'avec synchronisation iCloud': 'mit iCloud-Synchronisierung', 'Simple dès le départ': 'Von Anfang an einfach', 'Un achat unique.': 'Einmaliger Kauf.', 'Tout l’atelier inclus.': 'Die ganze Werkstatt inklusive.',
+  'Pas d’abonnement. iPhone, iPad, Mac, synchronisation iCloud et écrans ESP32 inclus.': 'Kein Abonnement. iPhone, iPad, Mac, iCloud-Sync und ESP32-Displays inklusive.',
   'Pour organiser un premier atelier et vérifier que UV Mate vous convient.': 'Organisieren Sie Ihre erste Werkstatt und testen Sie, ob UV Mate passt.', 'Stock, tâches, coûts et maintenance': 'Lager, Aufträge, Kosten und Wartung',
   'Pour synchroniser vos appareils et supprimer les limites de l’atelier.': 'Synchronisieren Sie Ihre Geräte und heben Sie Werkstattlimits auf.', 'Rapports PDF, Excel et CSV': 'PDF-, Excel- und CSV-Berichte', 'Analyses et prévisions avancées': 'Erweiterte Analysen und Prognosen',
   'Achat unique': 'Einmalkauf', 'Bientôt sur l’App Store': 'Bald im App Store', 'Ce qu’il faut savoir.': 'Was Sie wissen sollten.',
   'Faut-il garder l’iPhone près de la machine ?': 'Muss das iPhone an der Maschine bleiben?', 'Non. Une fois la tâche transmise, l’écran S3 ou P4 peut guider la production et enregistrer sa fin hors ligne. Les données reviennent dans UV Mate à la reconnexion.': 'Nein. Nach der Übertragung führt das S3- oder P4-Display offline durch die Produktion und speichert den Abschluss. Bei der Verbindung kommen die Daten zurück.',
   'Dois-je posséder un écran S3 ou P4 ?': 'Benötige ich ein S3- oder P4-Display?', 'Non. L’app fonctionne seule sur iPhone, iPad et Mac. Les écrans S3 et P4 ajoutent le suivi autonome directement dans l’atelier.': 'Nein. Die App funktioniert allein auf iPhone, iPad und Mac. S3- und P4-Displays ergänzen die autonome Verfolgung in der Werkstatt.',
-  'Non. UV Mate Pro coûte 14,99 € une seule fois, sans renouvellement mensuel ou annuel.': 'Nein. UV Mate Pro kostet einmalig 14,99 €, ohne monatliche oder jährliche Verlängerung.', 'Les données restent localement sur votre appareil. Avec Pro, vous pouvez activer la synchronisation privée iCloud entre vos appareils Apple.': 'Die Daten bleiben lokal auf Ihrem Gerät. Mit Pro können Sie die private iCloud-Synchronisierung aktivieren.',
+  'Non. UV Mate coûte 7,99 € une seule fois, sans renouvellement mensuel ou annuel.': 'Nein. UV Mate kostet einmalig 7,99 €, ohne monatliche oder jährliche Verlängerung.', 'Les données restent localement sur votre appareil. Vous pouvez activer la synchronisation privée iCloud entre vos appareils Apple.': 'Die Daten bleiben lokal auf Ihrem Gerät. Sie können die private iCloud-Synchronisierung aktivieren.',
   'Votre prochain travail commence ici.': 'Ihr nächster Auftrag beginnt hier.'
 });
 Object.assign(german, {
@@ -704,12 +704,12 @@ Object.assign(spanish, {
   'Avant la rupture': 'Antes de quedarse sin stock', 'Est-ce qu’il me reste assez de matière ?': '¿Me queda suficiente material?', 'Quantités, réservations et seuils d’alerte restent visibles.': 'Cantidades, reservas y alertas de stock permanecen visibles.',
   'Après production': 'Después de producir', 'Est-ce que ce travail m’a vraiment rapporté ?': '¿Este trabajo ha sido realmente rentable?', 'Coûts, chiffre d’affaires et bénéfice sont réunis par tâche.': 'Costes, ingresos y beneficio se agrupan por trabajo.',
   'Aussi sur iPad': 'También en iPad', 'Quand vous voulez voir tout l’atelier d’un coup.': 'Cuando quieres ver todo el taller de un vistazo.', 'La même information, avec plus d’espace pour le planning, le stock et les tâches. La barre latérale garde chaque partie de l’atelier à portée de main.': 'La misma información, con más espacio para planificación, stock y trabajos. La barra lateral mantiene todo el taller al alcance.',
-  'avec synchronisation iCloud Pro': 'con sincronización iCloud Pro', 'Simple dès le départ': 'Sencillo desde el principio', 'Essayez gratuitement.': 'Pruébalo gratis.', 'Passez à Pro une seule fois.': 'Pásate a Pro una sola vez.', 'Pas d’abonnement et aucune donnée supprimée si vous restez sur la version gratuite.': 'Sin suscripción y sin borrar datos si sigues con la versión gratuita.',
+  'avec synchronisation iCloud': 'con sincronización iCloud', 'Simple dès le départ': 'Sencillo desde el principio', 'Un achat unique.': 'Una sola compra.', 'Tout l’atelier inclus.': 'Todo el taller incluido.', 'Pas d’abonnement. iPhone, iPad, Mac, synchronisation iCloud et écrans ESP32 inclus.': 'Sin suscripción. iPhone, iPad, Mac, sincronización iCloud y pantallas ESP32 incluidas.',
   'Pour organiser un premier atelier et vérifier que UV Mate vous convient.': 'Organiza tu primer taller y comprueba si UV Mate encaja contigo.', 'Stock, tâches, coûts et maintenance': 'Stock, trabajos, costes y mantenimiento', 'Pour synchroniser vos appareils et supprimer les limites de l’atelier.': 'Sincroniza tus dispositivos y elimina los límites del taller.', 'Rapports PDF, Excel et CSV': 'Informes PDF, Excel y CSV', 'Analyses et prévisions avancées': 'Análisis y previsiones avanzadas',
   'Achat unique': 'Compra única', 'Bientôt sur l’App Store': 'Próximamente en App Store', 'Ce qu’il faut savoir.': 'Lo que debes saber.',
   'Faut-il garder l’iPhone près de la machine ?': '¿Hay que dejar el iPhone junto a la máquina?', 'Non. Une fois la tâche transmise, l’écran S3 ou P4 peut guider la production et enregistrer sa fin hors ligne. Les données reviennent dans UV Mate à la reconnexion.': 'No. Una vez enviado, la pantalla S3 o P4 guía la producción y registra el final sin conexión. Los datos vuelven a UV Mate al reconectar.',
   'Dois-je posséder un écran S3 ou P4 ?': '¿Necesito una pantalla S3 o P4?', 'Non. L’app fonctionne seule sur iPhone, iPad et Mac. Les écrans S3 et P4 ajoutent le suivi autonome directement dans l’atelier.': 'No. La app funciona sola en iPhone, iPad y Mac. Las pantallas S3 y P4 añaden seguimiento autónomo en el taller.',
-  'Non. UV Mate Pro coûte 14,99 € une seule fois, sans renouvellement mensuel ou annuel.': 'No. UV Mate Pro cuesta 14,99 € una sola vez, sin renovación mensual ni anual.', 'Les données restent localement sur votre appareil. Avec Pro, vous pouvez activer la synchronisation privée iCloud entre vos appareils Apple.': 'Los datos permanecen en tu dispositivo. Con Pro puedes activar la sincronización privada de iCloud.',
+  'Non. UV Mate coûte 7,99 € une seule fois, sans renouvellement mensuel ou annuel.': 'No. UV Mate cuesta 7,99 € una sola vez, sin renovación mensual ni anual.', 'Les données restent localement sur votre appareil. Vous pouvez activer la synchronisation privée iCloud entre vos appareils Apple.': 'Los datos permanecen en tu dispositivo. Puedes activar la sincronización privada de iCloud.',
   'Votre prochain travail commence ici.': 'Tu próximo trabajo empieza aquí.'
 });
 Object.assign(spanish, {
@@ -723,33 +723,33 @@ Object.assign(spanish, {
 });
 
 Object.assign(english, {
-  'Inclus avec UV Mate Pro': 'Included with UV Mate Pro',
-  'Avec UV Mate Pro': 'With UV Mate Pro',
+  'Inclus avec UV Mate': 'Included with UV Mate',
+  'Près de l’imprimante': 'Beside the printer',
   'Un écran tactile directement près de l’imprimante.': 'A touchscreen right beside the printer.',
   'L’opérateur voit la recette, suit les étapes, compte les pièces et termine le travail devant la machine, même hors ligne.': 'The operator sees the recipe, follows each step, counts pieces and completes the job at the machine, even offline.',
-  'Connexion aux écrans ESP32-S3 et ESP32-P4 incluse dans la version Pro.': 'Connection to ESP32-S3 and ESP32-P4 displays is included with Pro.',
+  'Connexion aux écrans ESP32-S3 et ESP32-P4 incluse.': 'Connection to ESP32-S3 and ESP32-P4 displays included.',
   'Pour synchroniser vos appareils et piloter la production depuis un écran placé près de l’imprimante.': 'Sync your devices and control production from a display beside the printer.',
   'Connexion aux écrans ESP32-S3 et ESP32-P4': 'Connection to ESP32-S3 and ESP32-P4 displays',
   'Travail et validation hors ligne sur ces écrans': 'Offline work and completion on these displays',
-  'Non. L’application fonctionne seule sur iPhone, iPad et Mac. Avec UV Mate Pro, vous pouvez en plus connecter un écran d’atelier ESP32-S3 ou ESP32-P4 pour travailler directement devant l’imprimante, y compris hors ligne.': 'No. The app works by itself on iPhone, iPad and Mac. With UV Mate Pro, you can also connect an ESP32-S3 or ESP32-P4 workshop display and work beside the printer, even offline.'
+  'Non. L’application fonctionne seule sur iPhone, iPad et Mac. L’écran d’atelier est une extension facultative pour travailler directement devant l’imprimante, y compris hors ligne. Deux plateformes sont compatibles : ESP32-S3 et ESP32-P4.': 'No. The app works by itself on iPhone, iPad and Mac. The workshop display is optional and supports offline work beside the printer. Two platforms are compatible: ESP32-S3 and ESP32-P4.'
 });
 Object.assign(german, {
-  'Inclus avec UV Mate Pro': 'In UV Mate Pro enthalten', 'Avec UV Mate Pro': 'Mit UV Mate Pro',
+  'Inclus avec UV Mate': 'In UV Mate enthalten', 'Près de l’imprimante': 'Neben dem Drucker',
   'Un écran tactile directement près de l’imprimante.': 'Ein Touchscreen direkt neben dem Drucker.',
   'L’opérateur voit la recette, suit les étapes, compte les pièces et termine le travail devant la machine, même hors ligne.': 'Der Bediener sieht das Rezept, folgt den Schritten, zählt Teile und beendet den Auftrag an der Maschine – auch offline.',
-  'Connexion aux écrans ESP32-S3 et ESP32-P4 incluse dans la version Pro.': 'Die Verbindung zu ESP32-S3- und ESP32-P4-Displays ist in Pro enthalten.',
+  'Connexion aux écrans ESP32-S3 et ESP32-P4 incluse.': 'Die Verbindung zu ESP32-S3- und ESP32-P4-Displays ist enthalten.',
   'Pour synchroniser vos appareils et piloter la production depuis un écran placé près de l’imprimante.': 'Synchronisieren Sie Ihre Geräte und steuern Sie die Produktion über ein Display am Drucker.',
   'Connexion aux écrans ESP32-S3 et ESP32-P4': 'Verbindung zu ESP32-S3- und ESP32-P4-Displays', 'Travail et validation hors ligne sur ces écrans': 'Offline arbeiten und abschließen auf diesen Displays',
-  'Non. L’application fonctionne seule sur iPhone, iPad et Mac. Avec UV Mate Pro, vous pouvez en plus connecter un écran d’atelier ESP32-S3 ou ESP32-P4 pour travailler directement devant l’imprimante, y compris hors ligne.': 'Nein. Die App funktioniert allein auf iPhone, iPad und Mac. Mit UV Mate Pro können Sie zusätzlich ein ESP32-S3- oder ESP32-P4-Werkstatt-Display verbinden und auch offline am Drucker arbeiten.'
+  'Non. L’application fonctionne seule sur iPhone, iPad et Mac. L’écran d’atelier est une extension facultative pour travailler directement devant l’imprimante, y compris hors ligne. Deux plateformes sont compatibles : ESP32-S3 et ESP32-P4.': 'Nein. Die App funktioniert allein auf iPhone, iPad und Mac. Das Werkstatt-Display ist optional und arbeitet auch offline. Kompatibel sind ESP32-S3 und ESP32-P4.'
 });
 Object.assign(spanish, {
-  'Inclus avec UV Mate Pro': 'Incluido con UV Mate Pro', 'Avec UV Mate Pro': 'Con UV Mate Pro',
+  'Inclus avec UV Mate': 'Incluido con UV Mate', 'Près de l’imprimante': 'Junto a la impresora',
   'Un écran tactile directement près de l’imprimante.': 'Una pantalla táctil junto a la impresora.',
   'L’opérateur voit la recette, suit les étapes, compte les pièces et termine le travail devant la machine, même hors ligne.': 'El operario ve la receta, sigue los pasos, cuenta las piezas y termina el trabajo ante la máquina, incluso sin conexión.',
-  'Connexion aux écrans ESP32-S3 et ESP32-P4 incluse dans la version Pro.': 'La conexión con pantallas ESP32-S3 y ESP32-P4 está incluida en Pro.',
+  'Connexion aux écrans ESP32-S3 et ESP32-P4 incluse.': 'La conexión con pantallas ESP32-S3 y ESP32-P4 está incluida.',
   'Pour synchroniser vos appareils et piloter la production depuis un écran placé près de l’imprimante.': 'Sincroniza tus dispositivos y controla la producción desde una pantalla junto a la impresora.',
   'Connexion aux écrans ESP32-S3 et ESP32-P4': 'Conexión con pantallas ESP32-S3 y ESP32-P4', 'Travail et validation hors ligne sur ces écrans': 'Trabajo y validación sin conexión en estas pantallas',
-  'Non. L’application fonctionne seule sur iPhone, iPad et Mac. Avec UV Mate Pro, vous pouvez en plus connecter un écran d’atelier ESP32-S3 ou ESP32-P4 pour travailler directement devant l’imprimante, y compris hors ligne.': 'No. La app funciona sola en iPhone, iPad y Mac. Con UV Mate Pro también puedes conectar una pantalla de taller ESP32-S3 o ESP32-P4 y trabajar junto a la impresora, incluso sin conexión.'
+  'Non. L’application fonctionne seule sur iPhone, iPad et Mac. L’écran d’atelier est une extension facultative pour travailler directement devant l’imprimante, y compris hors ligne. Deux plateformes sont compatibles : ESP32-S3 et ESP32-P4.': 'No. La app funciona sola en iPhone, iPad y Mac. La pantalla de taller es opcional y también funciona sin conexión. Es compatible con ESP32-S3 y ESP32-P4.'
 });
 
 const englishAttributes = {
